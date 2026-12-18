@@ -1,0 +1,6 @@
+a77e09388bbaa554bdcaf860af4b2edc  ncbi_dataset/data/gene.fna
+31d203e0ac10f8c42e586d16b7ef1530  ncbi_dataset/data/rna.fna
+af91187979360e50dc673e55cf4e7193  ncbi_dataset/data/protein.faa
+7831213230beaf0e140ec492cfa13486  ncbi_dataset/data/data_report.jsonl
+980883bae0efa3ead579d3e5fbea59b9  ncbi_dataset/data/product_report.jsonl
+1aec93af545ec5f8a7ee99ac4043a489  ncbi_dataset/data/dataset_catalog.json

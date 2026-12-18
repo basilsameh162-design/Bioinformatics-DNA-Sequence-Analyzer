@@ -1,0 +1,6 @@
+>Gene_Valid
+ATGCCGTA
+>Gene_Invalid
+ATGXBC
+>Gene_Lowercase
+atgc cgta
